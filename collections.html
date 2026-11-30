@@ -1,0 +1,846 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanThreads</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+   <link rel="shortcut icon" href="./images/logo.jpeg" type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    
+
+<nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 md:px-16 py-5 bg-[#f8f5ef] shadow-sm">
+
+    <!-- Logo -->
+     <h1 class="heading text-xl md:text-lg font-semibold">
+    <a href="/" class="flex items-center gap-2">
+        <img src="./images/logo.jpeg"
+             alt="Úrbanʈhreads Logo"
+             class="w-12 h-12 object-contain">
+
+        <span>Úrbanʈhreads</span>
+    </a>
+</h1>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex items-center gap-10 text-sm">
+        <a href="./index.html" class="hover:text-[#a58b70] transition">Home</a>
+        <a href="./collections.html" class="hover:text-[#a58b70] transition">Collection</a>
+        <a href="./categories.html" class="hover:text-[#a58b70] transition">Categories</a>
+        <a href="./about.html" class="hover:text-[#a58b70] transition">About</a>
+        <a href="./contact.html" class="hover:text-[#a58b70] transition">Contact</a>
+    </div>
+
+    <!-- Mobile Hamburger Menu -->
+    <details class="relative md:hidden">
+
+        <!-- Hamburger Icon -->
+        <summary class="list-none cursor-pointer text-3xl">
+            ☰
+        </summary>
+
+        <!-- Dropdown Menu -->
+        <div class="absolute right-0 top-10 w-56 bg-[#f8f5ef] shadow-lg rounded-md z-50 border border-[#e5ded3]">
+
+            <div class="flex flex-col text-center py-3">
+
+                <a href="#" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    Home
+                </a>
+
+                <a href="./collections.html" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    Collection
+                </a>
+
+                <a href="./categories.html" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    Categories
+                </a>
+
+                <a href="./about.html" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    About
+                </a>
+
+                <a href="./contact.html" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    Contact
+                </a>
+
+            </div>
+        </div>
+
+    </details>
+
+</nav>
+    <!-- hero section-->
+    <section class="bg-cover bg-center flex items-center justify-center text-center h-[350px] sm:h-[400px] lg:h-[600px]"
+        style="background-image: url('./media/hero2.png');">
+        <div class="text-white px-3">
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold mb-5">COLLECTION</h1>
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold mb-5 mt-5">Find Your Style</h2>
+            <p class="text-base sm:text-xl lg:text-2xl mb-5 mt-5">Discover outfits that express who you are.</p>
+        </div>
+    </section>
+
+    <section class="p-5">
+        <div class="max-w-7xl mx-auto px-5 flex items-center justify-start gap-6 sm:gap-10 lg:-translate-x-[125px]">
+            <a class="py-3 text-black hover:text-mist-500 text-xl" href="#all">All</a>
+            <a class="py-3 text-black hover:text-mist-500 text-xl" href="#women">Women</a>
+            <a class="py-3 text-black hover:text-mist-500 text-xl" href="#men">Men</a>
+            <a class="py-3 text-black hover:text-mist-500 text-xl" href="#kids">Kids</a>
+        </div>
+    </section>
+
+
+    <!--all section-->
+    <section class="p-5 m-5" id="all">
+        <h2 class="ms-5 font-bold text-center text-2xl mt-5 mb-3">All Collection</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-[150px] gap-y-5 p-5 w-fit mx-auto mt-5">
+            <!--1-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden ">
+                <img src="./media/shirt_jacket.png" alt="Shirt Jacket" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Shirt Jacket</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,499</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(120)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--2-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/oversized.png" alt="Oversized Hoodie" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Oversized Hoodie</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,299</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(185)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--3-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="media/puffer.png" alt="Puffer Jacket" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Puffer Jacket</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,999</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.4 <span
+                                class="text-gray-500">(155)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--4-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/cargo.png" alt="Cargo Pant" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Cargo Pant</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,399</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(142)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-[150px] gap-y-5 p-5 w-fit mx-auto mt-5">
+            <!--5-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden ">
+                <img src="./media/corduroy.png" alt="Corduroy Jacket" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Corduroy Jacket</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,999</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.3 <span
+                                class="text-gray-500">(89)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--6-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/wideleg.png" alt="Wide Leg Pant" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Wide Leg Pant</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,299</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.4 <span
+                                class="text-gray-500">(110)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--7-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/flannel.png" alt="Flannel Shirt" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Flannel Shirt</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹999</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(165)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--8-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/varsity.png" alt="Varsity Jacket" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Varsity Jacket</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹2,299</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(89)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!--women collection section-->
+    <section class="p-5 m-5" id="women">
+        <h2 class="ms-5 font-bold text-center text-2xl mt-5 mb-3">Women's Collection</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-[150px] gap-y-5 p-5 w-fit mx-auto mt-5">
+            <!--1-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden ">
+                <img src="./media/peplum.png" alt="Peplum Top" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Peplum Top</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹799</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(128)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--2-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/denim.png" alt="Denim Jacket" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Denim Jacket</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,499</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(215)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--3-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/skinny.png" alt="Skinny Fit Jeans" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Skinny Fit Jeans</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹999</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.4 <span
+                                class="text-gray-500">(186)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--4-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/hoodie.png" alt="Hoodie" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Hoodie</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹899</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(195)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-[150px] gap-y-5 p-5 w-fit mx-auto mt-5">
+            <!--5-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden ">
+                <img src="./media/flared.png" alt="Flared Jeans" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Flared Jeans</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,199</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(142)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--6-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/trench.png" alt="Trench Coat" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Trench Coat</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,999</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.7 <span
+                                class="text-gray-500">(96)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--7-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/sweater.png" alt="Sweater Top" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Sweater Top</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,499</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(118)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--8-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/momfit.png" alt="Mom Fit Jeans" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Mom Fit Jeans</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,199</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(203)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!--mens collection section -->
+    <section class="p-5 m-5" id="men">
+        <h2 class="ms-5 font-bold text-center text-2xl mt-5 mb-3">Men's Collection</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-[150px] gap-y-5 p-5 w-fit mx-auto mt-5">
+            <!--1-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden ">
+                <img src="./media/striped.png" alt="Striped Shirt" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Striped Shirt</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹899</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(128)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--2-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/hoodies.png" alt="Hoodie" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Hoodie</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,199</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(185)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--3-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/tshirt.png" alt="T-shirt" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">T-Shirt</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹699</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.4 <span
+                                class="text-gray-500">(210)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--4-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/straight.png" alt="Straight Fit Jeans" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Straight Fit Jeans</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,299</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(156)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-[150px] gap-y-5 p-5 w-fit mx-auto mt-5">
+            <!--5-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden ">
+                <img src="./media/cargo pants.png" alt="Cargo Pants" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Cargo Pants</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,499</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(132)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--6-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/flannel shirt.png" alt="Flannel Shirt" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Flannel Shirt</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹999</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(118)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--7-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/relaxed.png" alt="Relaxed Jeans" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Relaxed Jeans</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,399</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(174)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--8-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/bomber.png" alt="Bomber Jacket" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Bomber Jacket</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,999</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.7 <span
+                                class="text-gray-500">(96)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--kids collection section-->
+    <section class="p-5 m-5" id="kids">
+        <h2 class="ms-5 font-bold text-center text-2xl mt-5 mb-3">Kids' Collection</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-[150px] gap-y-5 p-5 w-fit mx-auto mt-5">
+            <!--1-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden ">
+                <img src="./media/tshirtt.png" alt="T-shirt" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">T-Shirt</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹399</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(145)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--2-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/romper.png" alt="Romper" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Romper</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹699</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(98)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--3-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/hoodiee.png" alt="Hoodie" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Hoodie</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹899</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(126)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--4-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/overall.png" alt="Denim Overall" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Denim Overall</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,199</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(85)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-[150px] gap-y-5 p-5 w-fit mx-auto mt-5">
+            <!--5-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden ">
+                <img src="./media/floral.png" alt="Floral Dress" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Floral Dress</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹899</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.7 <span
+                                class="text-gray-500">(156)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--6-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/sweatshirt.png" alt="Sweatshirt" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Sweatshirt</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹799</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(112)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--7-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/cardigan.png" alt="Cardigan" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Cardigan</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹999</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.6 <span
+                                class="text-gray-500">(74)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!--8-->
+            <div class="w-64 bg-mist-50 rounded-lg shadow-md overflow-hidden">
+                <img src="./media/jacket.png" alt="Jeans Jacket" class="w-full h-75 object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Jeans Jacket</h3>
+                    <div class="flex items-center justify-between mt-2">
+                        <p class="text-lg font-bold text-black">₹1,299</p>
+                        <p class="text-sm text-gray-600"><span class="text-yellow-500">★</span>4.5 <span
+                                class="text-gray-500">(91)</span></p>
+                    </div>
+                    <div class="flex w-full mt-3rounded overflow-hidden">
+                        <button
+                            class="flex-1 flex items-center justify-center gap-3 bg-black text-white py-2 mt-3 rounded hover:bg-gray-700"><i
+                                class="fa-solid fa-cart-shopping"></i><span class="font-medium">Add to
+                                Cart</span></button>
+                        <button class="w-14 flex items-center justify-center mt-3 ms-3 hover:text-red-500"><i
+                                class="fa-regular fa-heart text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--banner section-->
+    <section class="bg-cover bg-center flex items-center justify-center text-center h-[350px] sm:h-[450px] lg:h-[600px]"
+        style="background-image: url('./media/hero.png');">
+        <div class="text-black px-3">
+            <p class="mb-4 text-lg sm:text-2xl">NEW COLLECTION</p>
+            <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold mb-5">STYLE FOR EVERYONE</h2>
+            <p class="mb-5 text-base sm:text-xl">Latest Trends - Up to 50% OFF</p>
+            <a href="#all" class="inline-block border border-black px-5 py-2 hover:bg-gray-700 hover:text-white">SHOP
+                NOW</a>
+        </div>
+    </section>
+
+
+  <footer class="bg-[#f8f5ef] px-6 md:px-16 py-8">
+
+        <div class="flex flex-col md:flex-row justify-between items-center gap-5">
+
+            <h2 class="heading text-2xl tracking-widest"><a href="/"> Úrbanʈhreads</a>
+               
+            </h2>
+
+            <p class="text-sm text-gray-500">
+                © 2026 Úrbanʈhreads. All rights reserved.
+            </p>
+
+            <div class="flex gap-6 text-sm">
+                <a href="https://www.instagram.com/?hl=en" class="hover:text-[#a58b70]" target="_blank">Instagram</a>
+                <a href="https://in.pinterest.com/" class="hover:text-[#a58b70]" target="_blank">Pinterest</a>
+            </div>
+
+        </div>
+
+    </footer>

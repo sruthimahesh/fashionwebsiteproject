@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanThreads</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+   <link rel="shortcut icon" href="./images/logo.jpeg" type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    
+
+<nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 md:px-16 py-5 bg-[#f8f5ef] shadow-sm">
+
+    <!-- Logo -->
+    <h1 class="heading text-xl md:text-lg font-semibold">
+    <a href="/" class="flex items-center gap-2">
+        <img src="./images/logo.jpeg"
+             alt="Úrbanʈhreads Logo"
+             class="w-12 h-12 object-contain">
+
+        <span>Úrbanʈhreads</span>
+    </a>
+</h1>
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex items-center gap-10 text-sm">
+        <a href="./index.html" class="hover:text-[#a58b70] transition">Home</a>
+        <a href="./collections.html" class="hover:text-[#a58b70] transition">Collection</a>
+        <a href="./categories.html" class="hover:text-[#a58b70] transition">Categories</a>
+        <a href="./about.html" class="hover:text-[#a58b70] transition">About</a>
+        <a href="./contact.html" class="hover:text-[#a58b70] transition">Contact</a>
+    </div>
+
+    <!-- Mobile Hamburger Menu -->
+    <details class="relative md:hidden">
+
+        <!-- Hamburger Icon -->
+        <summary class="list-none cursor-pointer text-3xl">
+            ☰
+        </summary>
+
+        <!-- Dropdown Menu -->
+        <div class="absolute right-0 top-10 w-56 bg-[#f8f5ef] shadow-lg rounded-md z-50 border border-[#e5ded3]">
+
+            <div class="flex flex-col text-center py-3">
+
+                <a href="#" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    Home
+                </a>
+
+                <a href="./collections.html" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    Collection
+                </a>
+
+                <a href="./categories.html" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    Categories
+                </a>
+
+                <a href="./about.html" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    About
+                </a>
+
+                <a href="./contact.html" class="py-3 hover:bg-[#eee7dc] hover:text-[#a58b70]">
+                    Contact
+                </a>
+
+            </div>
+        </div>
+
+    </details>
+
+</nav>
+<br><br><br>
+  <section class="bg-gray-200">
+    <div class="max-w-6xl mx-auto px-5 py-14 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-sm text-[#a87943] font-semibold">New season, new favourites</p>
+      <h1 class="font-serif text-4xl md:text-6xl mt-3 leading-tight">Find a dress that feels like <span class="text-[#a87943]">you.</span></h1>
+      <p class="mt-5 text-gray-700 max-w-md">Whether it's a lazy Sunday or a big night out, browse our latest dresses and pick the one that makes getting dressed feel easy.</p>
+      <a href="#products" class="inline-block mt-7 bg-black text-white px-7 py-3 rounded-full hover:bg-[#a87943]">Start browsing</a>
+    </div>
+    <img src="./media/Main.png" alt="Model wearing a summer dress" class="w-full max-h-[480px] object-cover rounded-3xl">
+    </div>
+  </section>
+
+  <!-- Make it feel easy -->
+  <section class="max-w-6xl mx-auto px-5">
+    <h2 class="font-serif text-2xl md:text-3xl">Let's make it feel easy.</h2>
+    <div class="grid sm:grid-cols-3 gap-5 mt-6">
+      <div class="bg-gray-100 rounded-2xl p-6">
+        <h3 class="font-semibold">Shipping</h3>
+        <p class="text-sm text-gray-700 mt-1">Free delivery on orders above &#8377;1,999.</p>
+      </div>
+      <div class="bg-gray-100 rounded-2xl p-6">
+        <h3 class="font-semibold">Returns &amp; exchanges</h3>
+        <p class="text-sm text-gray-700 mt-1">Not quite right? Return or swap within 7 days.</p>
+      </div>
+      <div class="bg-gray-100 rounded-2xl p-6">
+        <h3 class="font-semibold">Finding your size</h3>
+        <p class="text-sm text-gray-700 mt-1">Unsure about fit? Ask us and we'll help you pick.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section id="products" class="max-w-6xl mx-auto px-5 mt-16">
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-sm">
+      <div class="flex flex-wrap gap-2">
+        <button data-filter="all" class="filter-btn px-5 py-2 rounded-full border bg-black text-white border-black">All</button>
+        <button data-filter="casual" class="filter-btn px-5 py-2 rounded-full border border-gray-300 hover:border-black">Casual</button>
+        <button data-filter="party" class="filter-btn px-5 py-2 rounded-full border border-gray-300 hover:border-black">Party</button>
+        <button data-filter="formal" class="filter-btn px-5 py-2 rounded-full border border-gray-300 hover:border-black">Formal</button>
+        <button data-filter="summer" class="filter-btn px-5 py-2 rounded-full border border-gray-300 hover:border-black">Summer</button>
+      </div>
+      <select class="border border-gray-300 rounded-full px-4 py-2">
+        <option>Sort by: Featured</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="max-w-6xl mx-auto px-5 mt-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10">
+
+      <!-- Product -->
+      <div data-cat="casual">
+        <img src="./media/1.jpg" alt="Floral Summer Dress" class="w-full aspect-[4/5] object-cover rounded-2xl">
+        <div class="mt-3 flex justify-between gap-3">
+          <h3 class="font-serif text-lg">Floral Summer Dress</h3>
+          <p class="font-semibold">&#8377;1,499</p>
+        </div>
+        <p class="text-sm text-gray-500">Casual</p>
+        <button class="mt-3 w-full bg-black text-white py-2 rounded-full hover:bg-[#a87943]">Add to bag</button>
+      </div>
+
+      <!-- Product -->
+      <div data-cat="formal">
+        <img src="./media/2.jpg" alt="Classic Black Midi" class="w-full aspect-[4/5] object-cover rounded-2xl">
+        <div class="mt-3 flex justify-between gap-3">
+          <h3 class="font-serif text-lg">Classic Black Midi</h3>
+          <p class="font-semibold">&#8377;1,999</p>
+        </div>
+        <p class="text-sm text-gray-500">Formal</p>
+        <button class="mt-3 w-full bg-black text-white py-2 rounded-full hover:bg-[#a87943]">Add to bag</button>
+      </div>
+
+      <!-- Product -->
+      <div data-cat="party">
+        <img src="./media/3.jpg" alt="Satin Evening Gown" class="w-full aspect-[4/5] object-cover rounded-2xl">
+        <div class="mt-3 flex justify-between gap-3">
+          <h3 class="font-serif text-lg">Satin Evening Gown</h3>
+          <p class="font-semibold">&#8377;3,499</p>
+        </div>
+        <p class="text-sm text-gray-500">Party</p>
+        <button class="mt-3 w-full bg-black text-white py-2 rounded-full hover:bg-[#a87943]">Add to bag</button>
+      </div>
+
+      <!-- Product -->
+      <div data-cat="casual">
+        <img src="./media/4.jpg" alt="Linen Wrap Dress" class="w-full aspect-[4/5] object-cover rounded-2xl">
+        <div class="mt-3 flex justify-between gap-3">
+          <h3 class="font-serif text-lg">Linen Wrap Dress</h3>
+          <p class="font-semibold">&#8377;1,799</p>
+        </div>
+        <p class="text-sm text-gray-500">Casual</p>
+        <button class="mt-3 w-full bg-black text-white py-2 rounded-full hover:bg-[#a87943]">Add to bag</button>
+      </div>
+
+      <!-- Product -->
+      <div data-cat="party">
+        <img src="./media/5.png" alt="Red Party Dress" class="w-full aspect-[4/5] object-cover rounded-2xl">
+        <div class="mt-3 flex justify-between gap-3">
+          <h3 class="font-serif text-lg">Red Party Dress</h3>
+          <p class="font-semibold">&#8377;2,299</p>
+        </div>
+        <p class="text-sm text-gray-500">Party</p>
+        <button class="mt-3 w-full bg-black text-white py-2 rounded-full hover:bg-[#a87943]">Add to bag</button>
+      </div>
+
+      <!-- Product -->
+      <div data-cat="summer">
+        <img src="./media/6.png" alt="Pastel Maxi Dress" class="w-full aspect-[4/5] object-cover rounded-2xl">
+        <div class="mt-3 flex justify-between gap-3">
+          <h3 class="font-serif text-lg">Pastel Maxi Dress</h3>
+          <p class="font-semibold">&#8377;2,099</p>
+        </div>
+        <p class="text-sm text-gray-500">Summer</p>
+        <button class="mt-3 w-full bg-black text-white py-2 rounded-full hover:bg-[#a87943]">Add to bag</button>
+      </div>
+
+      <!-- Product -->
+      <div data-cat="casual">
+        <img src="./media/7.png" alt="Denim Shirt Dress" class="w-full aspect-[4/5] object-cover rounded-2xl">
+        <div class="mt-3 flex justify-between gap-3">
+          <h3 class="font-serif text-lg">Denim Shirt Dress</h3>
+          <p class="font-semibold">&#8377;1,699</p>
+        </div>
+        <p class="text-sm text-gray-500">Casual</p>
+        <button class="mt-3 w-full bg-black text-white py-2 rounded-full hover:bg-[#a87943]">Add to bag</button>
+      </div>
+
+      <!-- Product -->
+      <div data-cat="party">
+        <img src="./media/8.png" alt="Cocktail Dress" class="w-full aspect-[4/5] object-cover rounded-2xl">
+        <div class="mt-3 flex justify-between gap-3">
+          <h3 class="font-serif text-lg">Cocktail Dress</h3>
+          <p class="font-semibold">&#8377;2,799</p>
+        </div>
+        <p class="text-sm text-gray-500">Party</p>
+        <button class="mt-3 w-full bg-black text-white py-2 rounded-full hover:bg-[#a87943]">Add to bag</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Need help -->
+  <section class="max-w-6xl mx-auto px-5 mt-20">
+    <div class="bg-gray-300 rounded-3xl px-6 py-12 text-center">
+      <p class="text-sm font-semibold text-[#a87943]">Good things start with a conversation</p>
+      <h2 class="font-serif text-3xl md:text-4xl mt-2">Can't decide? Talk to us.</h2>
+      <p class="mt-3 text-gray-700 max-w-md mx-auto">Ask about sizes, fabrics or your order, and we'll help you find the right fit.</p>
+      <a href="./contact.html" class="inline-block mt-6 bg-black text-white px-7 py-3 rounded-full hover:bg-[#a87943]">Send us a note</a>
+    </div>
+  </section>
+
+  <footer class="bg-[#f8f5ef] px-6 md:px-16 py-8">
+
+        <div class="flex flex-col md:flex-row justify-between items-center gap-5">
+
+          <h2 class="heading text-2xl tracking-widest"><a href="/"> Úrbanʈhreads</a>
+               
+            </h2>
+            <p class="text-sm text-gray-500">
+                © 2026 Úrbanʈhreads. All rights reserved.
+            </p>
+
+            <div class="flex gap-6 text-sm">
+                <a href="https://www.instagram.com/?hl=en" class="hover:text-[#a58b70]" target="_blank">Instagram</a>
+                <a href="https://in.pinterest.com/" class="hover:text-[#a58b70]" target="_blank">Pinterest</a>
+            </div>
+
+        </div>
+
+    </footer>
